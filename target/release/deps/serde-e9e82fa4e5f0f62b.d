@@ -1,0 +1,14 @@
+/Users/cameronbrooks/Projects/m3u8-mcp-server/target/release/deps/serde-e9e82fa4e5f0f62b.d: /Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/cameronbrooks/Projects/m3u8-mcp-server/target/release/build/serde-ef260045ee54927d/out/private.rs
+
+/Users/cameronbrooks/Projects/m3u8-mcp-server/target/release/deps/libserde-e9e82fa4e5f0f62b.rlib: /Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/cameronbrooks/Projects/m3u8-mcp-server/target/release/build/serde-ef260045ee54927d/out/private.rs
+
+/Users/cameronbrooks/Projects/m3u8-mcp-server/target/release/deps/libserde-e9e82fa4e5f0f62b.rmeta: /Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/cameronbrooks/Projects/m3u8-mcp-server/target/release/build/serde-ef260045ee54927d/out/private.rs
+
+/Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/cameronbrooks/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/cameronbrooks/Projects/m3u8-mcp-server/target/release/build/serde-ef260045ee54927d/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/cameronbrooks/Projects/m3u8-mcp-server/target/release/build/serde-ef260045ee54927d/out

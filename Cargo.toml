@@ -1,0 +1,25 @@
+[package]
+name = "m3u8-mcp-server"
+version = "1.0.0"
+edition = "2021"
+authors = ["Cameron Brooks"]
+description = "MCP server for parsing, probing, and downloading m3u8/HLS video streams"
+license = "MIT"
+repository = "https://github.com/brookcs3/m3u8-mcp-server"
+keywords = ["mcp", "m3u8", "hls", "video", "streaming"]
+categories = ["multimedia::video", "command-line-utilities"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", features = ["json", "rustls-tls", "blocking"] }
+
+[[bin]]
+name = "m3u8-mcp-server"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
